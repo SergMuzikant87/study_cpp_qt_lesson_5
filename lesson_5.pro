@@ -8,4 +8,4 @@ SOURCES += source/main.cpp source/stopwatch.cpp source/window_start.cpp
 HEADERS += source/stopwatch.h source/window_start.h
 
 DESTDIR = output
-TARGET = lesson_4
+TARGET = lesson_5
